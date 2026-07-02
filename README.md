@@ -1,6 +1,8 @@
 # 🧑‍💻 Guilherme Yuji 
 
- Meu nome é Guilherme Yuji, tenho 18 anos e sou estagiário na área de TI. Atualmente, curso Engenharia da Computação e estou dando meus primeiros passos no mundo da programação. Tenho estudado principalmente Java e Python, buscando evoluir minhas habilidades técnicas e meu raciocínio lógico. Estou construindo meu caminho com foco em aprender e crescer na área de desenvolvimento de software.
+Meu nome é Guilherme Yuji, tenho 19 anos. Sou estagiário de TI e estudante de Engenharia da Computação.
+
+Minha base técnica vem do suporte à infraestrutura, onde aprendi a investigar e resolver falhas estruturais na prática. Hoje, meu foco de carreira é 100% no desenvolvimento de software e Back-end. Utilizo este GitHub para documentar meus códigos, estruturação de APIs RESTful e modelagem de banco de dados.
 
  ### 🤖 Linguagens e Tecnologias
 
